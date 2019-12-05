@@ -50,15 +50,4 @@ There are essentially three stages:
 ```
 
 
-## Submitting a pull request for review
-1. This is most easily done via the Github website. Once you have pushed your branch, 
-   it will show up under the "branches" tab. Just click the button that says "New pull request"
-
-
-
-## Reviewing and merging
-(done by a member of the Approver team).
-1. I'll leave this for now. The github website is fairly clear on this, and it checks for conflicts
-   and offers a button to do the merge.
-   
-   (File last modified 2019-11-07 by Jack Hodges)
+Let's reference another page
