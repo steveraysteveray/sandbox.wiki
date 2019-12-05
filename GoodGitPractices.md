@@ -5,7 +5,7 @@ There are essentially three stages:
 
 1. [Making changes to file(s)](./GoodGitPractices#making-changes-to-file(s))
 1. [Submitting a pull request for review](./GoodGitPractices#submitting-a-pull-request-for-review)
-1. [Reviewing and merging](./GoodGitPractices#reviewing-and-merging)
+1. [Reviewing and merging](./GoodGitPractices#lets-reference-another-page)
 
 
 ## Making changes to file(s)
