@@ -51,6 +51,4 @@ There are essentially three stages:
 Blah blah
 Another blah blah from testbranch
 
-## Let's reference another page. 
-
-[Go to top](#qudt-best-practices-for-github)
+## Let's reference another page. [Go to top](#qudt-best-practices-for-github)
