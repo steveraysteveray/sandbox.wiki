@@ -48,6 +48,6 @@ There are essentially three stages:
 ```
     git push
 ```
-
+Blah blah
 
 ## Let's reference another page. [Go to top](#qudt-best-practices-for-github)
