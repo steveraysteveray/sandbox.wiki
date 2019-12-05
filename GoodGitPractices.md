@@ -3,9 +3,9 @@
 This is a brief cheat sheet for good practices as we use Github for QUDT.
 There are essentially three stages:
 
-1. [Making changes to file(s)](./GoodGitPractices#Making-changes-to-file(s))
-1. [Submitting a pull request for review](./GoodGitPractices#Submitting-a-pull-request-for-review)
-1. [Reviewing and merging](./GoodGitPractices#Reviewing-and-merging)
+1. [Making changes to file(s)](./GoodGitPractices#making-changes-to-file(s))
+1. [Submitting a pull request for review](./GoodGitPractices#submitting-a-pull-request-for-review)
+1. [Reviewing and merging](./GoodGitPractices#reviewing-and-merging)
 
 
 ## Making changes to file(s)
