@@ -1,6 +1,6 @@
 # Dimension Vocabulary Submission Guidelines
 
-This document describes the required procedures to submit a conforming dimension vector to an existing dimension vector vocabulary file, as well as the required metadata for submitting a new dimension vector vocabulary file (such as a new domain-specific vocabulary). Please follow our [git best practices](./GoodGitPractices.md).
+This document describes the required procedures to submit a conforming dimension vector to an existing dimension vector vocabulary file, as well as the required metadata for submitting a new dimension vector vocabulary file (such as a new domain-specific vocabulary). Please follow our [git best practices](./GoodGitPractices).
 
 [Adding a dimension vector to an existing vocabulary file](./Dimension%20Vocabulary%20Submission%20Guidelines.md#adding-a-dimension-vector-to-an-existing-vocabulary-file) (Recommended method)
 
